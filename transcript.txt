@@ -1,0 +1,18 @@
+Interviewer AI: What is the primary reason for leaving the organization?
+Employee: I'm leaving mainly because I received an offer with significantly better career growth opportunities and compensation.
+Interviewer AI: How would you describe your overall experience with the company?
+Employee: Overall it was a great experience. I learned a lot and the culture was generally supportive. However, the last year felt a bit stagnant in terms of my role.
+Interviewer AI: Could you elaborate on what you mean by 'stagnant' in your role over the last year?
+Employee: That's a fair point. The main take-away remains as I mentioned — room for improvement but my overall time here was valuable.
+Interviewer AI: What did you like most about working here?
+Employee: I really enjoyed the collaborative atmosphere and the smart colleagues I got to work with. The hackathons and learning days were a highlight for me.
+Interviewer AI: What could the company improve?
+Employee: The company should invest more in structured career development programs and internal mobility. The promotion process was also a bit opaque.
+Interviewer AI: How was your relationship with your manager and team?
+Employee: My relationship with my manager was positive most of the time. The team was very collaborative. Occasionally there were communication breakdowns during high-workload sprints.
+Interviewer AI: Can you elaborate on what you think caused these communication breakdowns and how they could have been prevented?
+Employee: That's a fair point. The main take-away remains as I mentioned — room for improvement but my overall time here was valuable.
+Interviewer AI: Would you recommend this company to others? Why or why not?
+Employee: Yes, I would recommend it — especially for someone early in their career. The learning environment is strong, though I'd suggest managing expectations around growth timelines.
+Interviewer AI: What specific aspects of the learning environment do you think are particularly beneficial for those early in their career?
+Employee: That's a fair point. The main take-away remains as I mentioned — room for improvement but my overall time here was valuable.
